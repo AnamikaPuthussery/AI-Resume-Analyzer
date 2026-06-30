@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Resume Analyzer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>AI Resume Analyzer</h1>
+
+<p>Upload your Resume (PDF or DOCX)</p>
+
+<form action="/upload" method="POST" enctype="multipart/form-data">
+
+<label>Upload Resume</label>
+
+<input type="file" name="resume" required>
+
+<br><br>
+
+<label>Paste Job Description</label>
+
+<textarea
+name="job_description"
+rows="10"
+cols="60"
+placeholder="Paste Job Description Here..."
+required></textarea>
+
+<br><br>
+
+<button type="submit">
+Analyze Resume
+</button>
+
+</form>
+
+<button type="submit">Upload Resume</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
